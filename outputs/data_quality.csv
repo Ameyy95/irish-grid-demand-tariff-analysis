@@ -1,0 +1,14 @@
+check,value,details
+demand_mw_interval_coverage,20155,Expected 35040 UTC 15-minute intervals
+demand_mw_missing_15min_intervals,14885,"No imputation; sample missing UTC dates: 2025-01-02, 2025-02-12, 2025-02-13, 2025-02-14, 2025-02-15, 2025-02-16, 2025-02-17, 2025-02-18, 2025-03-19, 2025-03-20, 2025-03-21, 2025-03-22, 2025-03-23, 2025-03-24, 2025-03-25, 2025-03-30, 2025-04-09, 2025-04-10, 2025-04-11, 2025-04-12"
+demand_mw_incomplete_hours,3722,Forecasting uses only hours containing all four 15-minute readings
+demand_mw_duplicate_overlap_rows,not recorded in cached source metadata,Repeated timestamp rows are checked for conflicting values before de-duplication
+wind_mw_interval_coverage,35032,Expected 35040 UTC 15-minute intervals
+wind_mw_missing_15min_intervals,8,"No imputation; sample missing UTC dates: 2025-01-02, 2025-02-17, 2025-03-20, 2025-03-30, 2025-07-24"
+wind_mw_incomplete_hours,5,Forecasting uses only hours containing all four 15-minute readings
+wind_mw_duplicate_overlap_rows,not recorded in cached source metadata,Repeated timestamp rows are checked for conflicting values before de-duplication
+source_intervals_on_2025-03-30_UTC,demand=92; wind=92,Observed record counts after interpreting the API timestamps as UTC; these counts do not establish the source timezone.
+source_intervals_on_2025-10-26_UTC,demand=96; wind=96,Observed record counts after interpreting the API timestamps as UTC; these counts do not establish the source timezone.
+source_time_interpretation,UTC,EffectiveTime is timezone-naive and the published chart page does not specify a timezone. UTC is an analysis assumption that requires confirmation with EirGrid.
+demand_empty_api_windows,23,See outputs/source_window_status.csv; empty responses are not imputed.
+wind_empty_api_windows,0,See outputs/source_window_status.csv; empty responses are not imputed.

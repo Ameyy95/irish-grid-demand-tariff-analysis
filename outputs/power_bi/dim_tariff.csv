@@ -1,0 +1,4 @@
+tariff_id,tariff_name
+flat,Illustrative flat rate
+day_night,Illustrative day/night
+smart_tou,Illustrative smart time-of-use

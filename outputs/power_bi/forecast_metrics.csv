@@ -1,0 +1,5 @@
+period,model,n_hours,mae_mw,rmse_mw,first_local_date,last_local_date
+validation,previous_week_same_utc_hour,168,154.77232142857142,215.59135952211824,2025-10-22,2025-10-28
+validation,hist_gradient_boosting,168,196.24331079226778,253.99191716852633,2025-10-22,2025-10-28
+holdout,previous_week_same_utc_hour,504,251.40575396825398,387.1898230550242,2025-12-10,2025-12-30
+holdout,hist_gradient_boosting,504,274.93654895931024,348.5331914549728,2025-12-10,2025-12-30

@@ -1,0 +1,41 @@
+{
+  "data_source": "EirGrid Smart Grid Dashboard \u2014 All Island (All)",
+  "data_start_utc": "2025-01-01T00:00:00+00:00",
+  "data_end_utc_exclusive": "2026-01-01T00:00:00+00:00",
+  "forecast": {
+    "holdout_start": "2025-12-10",
+    "holdout_end": "2025-12-30",
+    "validation_start": "2025-10-22",
+    "validation_end": "2025-10-28",
+    "baseline_holdout_mae_mw": 251.40575396825398,
+    "baseline_holdout_rmse_mw": 387.1898230550242,
+    "model_holdout_mae_mw": 274.93654895931024,
+    "model_holdout_rmse_mw": 348.5331914549728,
+    "mae_reduction_percent": -9.359688320430246,
+    "holdout_hours": 504,
+    "holdout_expected_hours": 1464,
+    "validation_expected_hours": 1465,
+    "holdout_coverage_percent": 34.42622950819672,
+    "validation_coverage_percent": 11.467576791808874,
+    "highest_model_error_local_hour": 8,
+    "highest_model_error_local_date": "2025-12-25",
+    "max_hourly_model_mae_mw": 421.0435252829659
+  },
+  "cheapest_tariff_by_shift": [
+    {
+      "shift_percent": 0,
+      "plan": "Illustrative flat rate",
+      "annual_bill_eur": 1371.5
+    },
+    {
+      "shift_percent": 10,
+      "plan": "Illustrative smart time-of-use",
+      "annual_bill_eur": 1369.82
+    },
+    {
+      "shift_percent": 20,
+      "plan": "Illustrative smart time-of-use",
+      "annual_bill_eur": 1347.13
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+tariff_id,tariff_name,time_bands_local,flat_rate_eur_per_kwh,day_rate_eur_per_kwh,night_rate_eur_per_kwh,peak_rate_eur_per_kwh,standing_charge_eur_per_day,tax_assumption,source_type
+flat,Illustrative flat rate,All hours,0.31,,,,0.7,Illustrative rates and standing charge are assumed all-in; no separate tax or levy is added.,Illustrative; not a current supplier offer
+day_night,Illustrative day/night,Day 07:00-23:00; night 23:00-07:00,,0.34,0.16,,0.72,Illustrative rates and standing charge are assumed all-in; no separate tax or levy is added.,Illustrative; not a current supplier offer
+smart_tou,Illustrative smart time-of-use,Off-peak 23:00-07:00; peak 17:00-19:00; day otherwise,,0.31,0.14,0.5,0.7,Illustrative rates and standing charge are assumed all-in; no separate tax or levy is added.,Illustrative; not a current supplier offer
